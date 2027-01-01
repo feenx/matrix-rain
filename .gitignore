@@ -1,0 +1,28 @@
+# Local preferences, generated resources and diagnostics
+/settings.json
+/screen-saver.json
+/status.json
+/saver-error.txt
+*.tmp
+*.log
+*.bin
+*.ico
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.vscode/
+.idea/
+
+# Build products
+/build/
+/dist/
+/runtime/
+/icon.png
+*.spec
+*.zip
+*.exe
+*.scr
+*.lnk
+*.dll
+*.pyd
