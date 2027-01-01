@@ -1,5 +1,7 @@
 # Matrix Rain
 
+For Apple silicon Macs running macOS 27 or newer, see the [Mac build and installation guide](macOS/README.md).
+
 A live Windows wallpaper and screen saver. Direct3D 11 draws four layers of green code behind the desktop icons. The characters stay on a fixed grid while light travels down each column. The animation is generated on the GPU and works offline.
 
 - Each display gets a native-resolution surface. HDR displays use FP16 scRGB when Windows HDR is enabled. Other displays use sRGB.

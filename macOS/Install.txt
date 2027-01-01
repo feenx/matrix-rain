@@ -1,0 +1,24 @@
+Matrix Rain for Apple silicon · macOS 27 or newer
+
+Install either component or both.
+
+Wallpaper
+Drag Matrix Rain.app into Applications. Eject the disk image after installation
+and open the app from Applications. Use the rain cloud in the menu bar for
+settings, pause, launch at login and quit. If you hide the icon, open the app
+again from Applications to reach settings.
+
+Screen saver
+Open Matrix Rain.saver and follow the macOS installation prompt. Select Matrix
+Rain in System Settings and open its options. The wallpaper app does not need
+to be running.
+
+Preferences
+Choose the resolution profile to edit text size and density. The correct profile
+is selected automatically for each display. Copying another mode's appearance
+is a one-time operation. Choose Save to apply it.
+
+Removal
+Turn off Launch at Login, quit the app and move it to the Trash. Select another
+screen saver and remove Matrix Rain.saver from ~/Library/Screen Savers (or
+/Library/Screen Savers if installed for all users).
